@@ -15,6 +15,10 @@
 **[SARE (Stark Autonomous Rest Engine)](https://github.com/raghavmadhav333-oss/SARE)**  
 *A premium, fully autonomous background utility featuring dynamic Pillow rendering, eased Tkinter physics, and neural TTS that forces me to take breaks using real Iron Man voice lines.*
 
+<a href="https://github.com/raghavmadhav333-oss/SARE">
+  <img src="https://raw.githubusercontent.com/raghavmadhav333-oss/SARE/main/ironman.png" width="600" style="border-radius: 8px;" />
+</a>
+
 ---
 
 ### 🧠 My "Tech Stack"
@@ -35,6 +39,15 @@ I leverage the most advanced multimodal AI models to generate code, architect sy
 - ⏱️ I can spend 6+ hours completely immersed in reviewing topics, learning new systems, and building random stuff without ever looking at the clock.
 - 🌌 I frequently dive into intensely complex topics (like PINNs in aeronautics) without any prior knowledge—I just love having those complex words, theorems, and neural networks right in front of my eyes.
 - 💡 My philosophy: You don't need to manually type every line of code if you know how to architect the vision and direct the AI to build it flawlessly.
+
+---
+
+### 📜 Credentials
+<div align="center">
+  <a href="https://credsverse.com/credentials/56d238aa-3b88-457e-a653-9e5afe217028">
+    <img src="https://cdn.certifier.io/af2b80c7-9578-44bc-b30d-e79c278b79d9/credentials/01m0px38mf6m2ha1pgj31fq8z1/designs/01j8hk6ea85p2t3w4sf5gb68sh/zg_pUEWdV0.png" width="600" style="border-radius: 8px;" />
+  </a>
+</div>
 
 ---
 
